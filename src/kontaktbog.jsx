@@ -29,9 +29,9 @@ function Kontaktbog () {
               <span className="kontaktelement">Navn: {kontakt.navn}</span>
               <span className="kontaktelement">Efternavn: {kontakt.efternavn}</span>
               <span className="kontaktelement">Email: {kontakt.email}</span>
-              <span className="kontaktelement">Tlf:{kontakt.tlf}</span>
-              <span className="kontaktelement">Firma:{kontakt.firma}</span>
-              <span className="kontaktelement">Stilling:{kontakt.stilling}</span>
+              <span className="kontaktelement">Tlf: {kontakt.tlf}</span>
+              <span className="kontaktelement">Firma: {kontakt.firma}</span>
+              <span className="kontaktelement">Stilling: {kontakt.stilling}</span>
 
             </li>
           ))}
