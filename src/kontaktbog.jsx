@@ -22,7 +22,7 @@ function Kontaktbog () {
       {kontakter.length === 0 ? (
         <p className="ingenkontakter">Ingen kontakter endnu</p>
       ) : (
-        <ul>
+        <ul className="uldiv">
           {kontakter.map((kontakt, index) => (
             <li key={index}  className="kontaktertemplate">
 
